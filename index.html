@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Questline</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A personal planner that scores your week. Your data stays on your phone.">
+<meta name="theme-color" content="#2033c9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="view" tabindex="-1"></main>
+
+<nav id="nav" aria-label="Main">
+  <div class="tabs">
+    <i class="slide"></i>
+    <a href="#today" data-tab="today"></a>
+    <a href="#calendar" data-tab="calendar"></a>
+    <button type="button" class="add" data-act="new-task" aria-label="Add a task"></button>
+    <a href="#streak" data-tab="streak"></a>
+    <a href="#review" data-tab="review"></a>
+  </div>
+</nav>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="burst" aria-hidden="true"></div>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+
+<noscript>Questline needs JavaScript. Turn it on in your browser settings, then reload.</noscript>
+<script src="engine.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
